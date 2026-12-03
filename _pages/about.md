@@ -36,8 +36,8 @@ You can find my [CV here](https://drive.google.com/file/d/1Jf5hgSD3TvGQ8l3M5ivik
 - *2026.10* &nbsp;&nbsp;🎉🎉 **[Learning What to Keep](https://openreview.net/forum?id=CrbncXxj6j)** was accepted to the ***NeurIPS 2026 TTCL Workshop***.
 - *2026.10* &nbsp;🚀🚀 **[TAILOR](https://arxiv.org/abs/2610.00780)** released: [code](https://github.com/aaFrostnova/Tailor) is now open-sourced.
 - *2026.09* &nbsp;&nbsp;🎉🎉 **[Latent Barrier Steering](https://arxiv.org/abs/2611.13227)** was accepted to ***NeurIPS 2026***.
-- *2026.08* &nbsp;&nbsp;🎉🎉 **[Disappearing Ink: Obfuscation Breaks N-gram Code Watermarks in Theory and Practice](https://aclanthology.org/2026.findings-emnlp.1372/)** was accepted to ***EMNLP 2026***.
-- *2026.07* &nbsp;&nbsp;🎉🎉 **[MetaState: Persistent Working Memory Enhances Reasoning in Discrete Diffusion Language Models](https://proceedings.colm.cc/paper_files/paper/2026/hash/d5a655b8b373737b4f2aea8f78e5e754-Abstract-Conference.html)** was accepted to ***COLM 2026***.
+- *2026.08* &nbsp;&nbsp;🎉🎉 **[Disappearing Ink](https://aclanthology.org/2026.findings-emnlp.1372/)** was accepted to ***EMNLP 2026***.
+- *2026.07* &nbsp;&nbsp;🎉🎉 **[MetaState](https://proceedings.colm.cc/paper_files/paper/2026/hash/d5a655b8b373737b4f2aea8f78e5e754-Abstract-Conference.html)** was accepted to ***COLM 2026***.
 - *2026.05* &nbsp;🚀🚀 **[CiteTracer](https://github.com/aaFrostnova/CiteTracer)** released — code and dataset are now open-sourced.
 - *2026.02* &nbsp;&nbsp;🎉🎉 **PROMPTMINER** is accepted to ***CVPR 2026***. See you in Denver!
 - *2025.11* &nbsp;🚀🚀 **[PROMPTMINER](https://github.com/aaFrostnova/PromptMiner)** released — code is now open-sourced.
