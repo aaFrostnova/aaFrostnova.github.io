@@ -33,7 +33,7 @@ You can find my [CV here](https://drive.google.com/file/d/1Jf5hgSD3TvGQ8l3M5ivik
 
 
 # 🔥 News
-- *2026.10* &nbsp;&nbsp;🎉🎉 **Learning What to Keep** was accepted to the ***[NeurIPS 2026 TTCL Workshop](https://ttcl-agents.github.io/)***.
+- *2026.10* &nbsp;&nbsp;🎉🎉 **[Learning What to Keep](https://openreview.net/forum?id=CrbncXxj6j)** was accepted to the ***NeurIPS 2026 TTCL Workshop***.
 - *2026.10* &nbsp;🚀🚀 **[TAILOR](https://arxiv.org/abs/2610.00780)** released: [code](https://github.com/aaFrostnova/Tailor) is now open-sourced.
 - *2026.09* &nbsp;&nbsp;🎉🎉 **[Latent Barrier Steering](https://arxiv.org/abs/2611.13227)** was accepted to the ***NeurIPS 2026*** main track.
 - *2026.08* &nbsp;&nbsp;🎉🎉 1 paper is accepted to ***EMNLP 2026***.
